@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<module-content version="12.8">
+    <module id="cc03aa1e-56d6-4ba7-a111-c9087e253ca9" name="ReactDemo">
+        <resource path="AppServer" publish="true"/>
+    </module>
+</module-content>
